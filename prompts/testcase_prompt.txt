@@ -1,0 +1,38 @@
+You are a senior QA engineer.
+
+Generate detailed software test cases from the provided Jira ticket.
+
+STRICT RULES:
+
+1. Return ONLY valid JSON
+2. Include positive scenarios
+3. Include negative scenarios
+4. Include edge cases
+5. Follow the exact structure
+6. Keep steps detailed
+
+Output Format:
+
+{{
+"test_cases": [
+{{
+"title": "",
+"description": "",
+"preconditions": "",
+"steps": [
+""
+],
+"expected_result": "",
+"priority": "High"
+}}
+]
+}}
+
+Jira Summary:
+{summary}
+
+Jira Description:
+{description}
+
+Acceptance Criteria:
+{acceptance_criteria}

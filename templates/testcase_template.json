@@ -1,0 +1,15 @@
+{
+  "fields": [
+    "title",
+    "description",
+    "preconditions",
+    "steps",
+    "expected_result",
+    "priority"
+  ],
+  "rules": [
+    "Include positive scenarios",
+    "Include negative scenarios",
+    "Include edge cases"
+  ]
+}

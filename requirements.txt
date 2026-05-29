@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+jira
+langchain
+langchain-ollama
+pandas
+openpyxl
+reportlab
